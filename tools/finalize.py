@@ -17,7 +17,7 @@ def best_image(url):
  result=MEDIA.get(original,{})
  if result.get('status')==200 and not result.get('missing'):return result['url']
  return url
-pages=[p for p in ROOT.rglob('index.html') if not any(x in p.relative_to(ROOT).parts for x in ['audit','public','dist','.git','wp-content','wp-includes'])]
+pages=[p for p in ROOT.rglob('index.html') if not any(x in p.relative_to(ROOT).parts for x in ['audit','content','public','dist','.git','wp-content','wp-includes'])]
 for p in pages:
  text=p.read_text();s=Soup(text,'lxml')
  if s.body and not s.body.get('id'):s.body['id']='top'
@@ -86,7 +86,7 @@ for name,title,markup in [
  else:(ROOT/name).mkdir(exist_ok=True);(ROOT/name/'index.html').write_text('<!DOCTYPE html>\n'+str(s.html))
 index=[];routes=[]
 for p in ROOT.rglob('index.html'):
- if any(x in p.relative_to(ROOT).parts for x in ['audit','public','dist','.git','wp-content','wp-includes']):continue
+ if any(x in p.relative_to(ROOT).parts for x in ['audit','content','public','dist','.git','wp-content','wp-includes']):continue
  s=Soup(p.read_text(),'lxml');m=s.select_one('main') or (s.body if p.parent.name=='symposium' else None)
  if not m:continue
  for t in m.select('script,style,.blog-share'):t.decompose()

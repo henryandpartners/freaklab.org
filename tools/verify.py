@@ -77,6 +77,10 @@ import xml.etree.ElementTree as ET
 for name in ['feed.xml','sitemap.xml']:
  try:ET.parse(SITE/name)
  except ET.ParseError as error:errors.append(['Invalid XML',name,str(error)])
+for record in json.loads((SITE/'assets/search-index.json').read_text()):
+ check(record['url'],SITE/'index.html','search result')
+config=json.loads((ROOT/'vercel.json').read_text())
+if config.get('outputDirectory')!='public':errors.append(['Vercel must deploy only public/'])
 report={'published_url_coverage':len(data['posts']),'html_documents':len(pages),'verified_local_targets':len(assets),'external_image_urls':len(external_images),'published_types':dict(Counter(p['type'] for p in data['posts'])),'recovered_detail_pages':len(recovered['restored']),'source_profiles_without_biography_or_gallery':recovered['no_description_or_gallery'],'errors':errors,'warnings':warnings}
 (ROOT/'audit/verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
 print(json.dumps({'html_documents':len(pages),'error_count':len(errors),'warning_count':len(warnings),'sample_errors':errors[:12]},ensure_ascii=False,indent=2))

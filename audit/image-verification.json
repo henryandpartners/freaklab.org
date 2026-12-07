@@ -1,7 +1,252 @@
 {
-  "remote_image_urls": 624,
-  "previously_verified_in_media_audit": 624,
-  "additional_checks": [],
+  "remote_image_urls": 625,
+  "previously_verified_in_media_audit": 564,
+  "additional_checks": [
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/lf_pathway.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/lf_shaman.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/nhm_hero.webp",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_02.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_03.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_04.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_05.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_07.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_08.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_09.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_10.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_11.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_12.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_13.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_15.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_lab_divider.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_wall_08.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_wall_14.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/phits_wall_16.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/rayong_3.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s18_2.png",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s20_0.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s20_1.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s21_0.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s21_1.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s22_0.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s22_1.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s23_2.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s24_3.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s24_4.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s24_5.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s25_0.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s25_4.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s26_3.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s27_4.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s28_3.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/s28_4.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_01.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_03.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_04.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_05.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_06.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_07.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_08.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_09.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_10.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_11.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_13.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_15.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_16.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_17.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sg_18.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_catts.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_elaine.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_esther.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_henry.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_iwasaki.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_pakpoom.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_switzer.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_thanakrit.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pub-6509346c2fdc47328b748c024f30f006.r2.dev/symposium/assets/sp_tremmel.jpg",
+      "status": 200
+    }
+  ],
   "local_originals": 439,
   "missing_unused_original_attachment": [
     "https://freaklab.org/wp-content/uploads/2017/07/\u0e17\u0e48\u0e32\u0e19-\u0e27-poster.004.jpeg"

@@ -9,5 +9,5 @@ with tarfile.open(ROOT/'content/original-pages.tar.gz','r:gz') as archive:
   if not member.isfile() or relative.is_absolute() or '..' in relative.parts:raise ValueError('Unsafe snapshot path')
   destination=CACHE/relative;destination.parent.mkdir(parents=True,exist_ok=True)
   destination.write_bytes(archive.extractfile(member).read())
-for script in ['migrate.py','restore_content.py','finalize.py','build.py','verify.py']:
+for script in ['migrate.py','restore_content.py','prepare_overrides.py','finalize.py','build.py','verify.py']:
  subprocess.run([sys.executable,str(ROOT/'tools'/script)],cwd=ROOT,check=True)

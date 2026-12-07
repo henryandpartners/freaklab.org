@@ -1,5 +1,13 @@
 # Migration audit — 29 October 2026
 
+## Follow-up — 8 December 2026
+
+Integrated the newer `main` branch through `41fa9e8`. Preserved its symposium scroll redesign and revised program through a rebuildable authored override, normalized its logo and navigation to static resources, removed WordPress login links, and fixed the hidden mobile menu button and its expanded/Escape behavior. The old standalone scroll URL now redirects to the canonical symposium page.
+
+Vercel configuration now explicitly publishes only `public/`, without a build command or framework detection. The package contains **286 HTML documents** (the previous 285 plus the scroll alias). Published record coverage remains **222**. The full offline rebuild and local resource/source-text checks were rerun; the earlier browser interaction report below describes the October build and does not verify the revised symposium layout. Fresh browser verification is blocked while the user's Mac is locked.
+
+The live WordPress installation remains on PHP 7.4.33. Plesk confirmed a pre-repair backup, `freaklab.org__2026-12-07T19_17_22+0700.zip`, at 1180 MB. No live plugin or PHP setting has been changed. This static migration does not repair or secure the still-accessible WordPress installation.
+
 The clone was a WordPress HTML export with active plugin scripts, unavailable server endpoints, broken relative links, lazy-loading placeholders, missing fonts, and reduced card thumbnails. Its empty detail pages did not contain the underlying custom-field descriptions.
 
 The migration captures the public original and recovers published editorial fields through the existing Plesk session. WordPress content and the database were not modified. A private export was saved outside website roots; no credentials, drafts, account records, or internal plugin settings are included in the public deployment.

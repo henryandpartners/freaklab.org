@@ -47,3 +47,9 @@ The capture and media-download scripts are migration tools, not deployment steps
 See [AUDIT.md](AUDIT.md) for the findings and verification limits, and [HOSTATOM-DEPLOY.md](HOSTATOM-DEPLOY.md) for preview, cutover, security, and rollback instructions.
 
 The full-resolution originals are used where available. Images absent from the R2 copy are retained locally. No generated upscaling is used.
+
+## Vercel backup preview
+
+Deploy the repaired branch `fix/static-migration` from the repository root. `vercel.json` explicitly selects the committed `public/` output with no build command. Deploying the repository root as static output serves the older authoring/export files and can expose migration reference files.
+
+Newer authored pages live in `content/overrides/`. The December 2026 symposium redesign is preserved there, including its revised March 26–28, 2027 program. Run `python3 tools/prepare_overrides.py` before `tools/finalize.py` when changing these pages; the full rebuild applies them automatically. The old `/symposium-scroll.html` URL redirects to `/symposium/`.
